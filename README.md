@@ -1,1 +1,5 @@
-# fifaworldcup
+-   [FIFA World Cup](http://fifa-world-cup-ph.com) --- Word Cup in FIFA
+-   [FIFA Qualifiers](http://fifaqualifiers.com) --- Team Player Qualifiers
+-   [FIFA Results Today](http://fifaresultstoday.com) --- Results Today Prediction
+-   [FIFA Matches Today](http://fifamatchestoday.com) --- Matches Odd
+-   [FIFA World Cup](http://fifaworldcupph.com) --- Word Cup in FIFA
